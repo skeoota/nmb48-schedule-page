@@ -227,12 +227,12 @@
       "nishizumi_misaki_eb59e4c9"
     ],
     "special_notes": [
-      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※来場者限定メッセージ入りL版写真付き",
-      "※当キャンペーンは予告なく終了する場合がございます。",
       "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
+      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※平日の通常公演限定となります。",
-      "※応募方法は通常通りです。応募枠も問いません。"
+      "※応募方法は通常通りです。応募枠も問いません。",
+      "※当キャンペーンは予告なく終了する場合がございます。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -470,11 +470,11 @@
     "ticket_sales": []
   },
   {
-    "id": "show_2026-12-13_1400_8",
-    "entry_id": "12985384252",
-    "entry_title": "12月7日～12月13日 NMB48劇場公演スケジュール",
-    "entry_url": "https://ameblo.jp/nmb48/entry-12985384252.html",
-    "pub_date": "Thu, 03 Dec 2026 09:20:00 +0900",
+    "id": "show_2026-12-13_1400_1",
+    "entry_id": "12987306333",
+    "entry_title": "12月13日公演 出演メンバー変更のお知らせ",
+    "entry_url": "https://ameblo.jp/nmb48/entry-12987306333.html",
+    "pub_date": "Sat, 12 Dec 2026 21:00:00 +0900",
     "date": "2026-12-13",
     "year_month": "2026-12",
     "date_display": "2026年12月13日(日)",
@@ -484,13 +484,13 @@
     "full_title": "「青春！恋のDestination」公演【女性のお客様歓迎】",
     "event_type": "女性のお客様歓迎",
     "is_members_undecided": false,
-    "members_raw": "青原優花、石山千尋、内田愛彩、衣笠彩実、木根彩呂花、澁谷愛紗南、新澤菜央、竹田京加、田中美空、西田帆花、福野杏実、松岡さくら、村井悠莉、桜井ひまり、高橋樹奈、西住美咲妃",
+    "members_raw": "青原優花、石山千尋、衣笠彩実、木根彩呂花、坂下真心、澁谷愛紗南、新澤菜央、竹田京加、田中美空、西田帆花、福野杏実、松岡さくら、村井悠莉、桜井ひまり、高橋樹奈、西住美咲妃",
     "members": [
       "aobara_yuka_dec50853",
       "ishiyama_chihiro_764a26dd",
-      "uchida_aisha_c556d182",
       "kinugasa_ayami_0b95ac10",
       "kine_iroha_5de22a82",
+      "sakashita_mako_eace6ab1",
       "shibuya_asana_97969ded",
       "shinzawa_nao_e5dbe82d",
       "takeda_kyoka_15efbecb",
@@ -503,16 +503,18 @@
       "takahashi_juna_b8719149",
       "nishizumi_misaki_eb59e4c9"
     ],
-    "special_notes": [],
+    "special_notes": [
+      "※内田愛彩が体調不良の為休演。坂下真心が出演いたします。"
+    ],
     "fany_performance_id": null,
     "ticket_sales": []
   },
   {
-    "id": "show_2026-12-13_1800_9",
-    "entry_id": "12985384252",
-    "entry_title": "12月7日～12月13日 NMB48劇場公演スケジュール",
-    "entry_url": "https://ameblo.jp/nmb48/entry-12985384252.html",
-    "pub_date": "Thu, 03 Dec 2026 09:20:00 +0900",
+    "id": "show_2026-12-13_1800_2",
+    "entry_id": "12987306333",
+    "entry_title": "12月13日公演 出演メンバー変更のお知らせ",
+    "entry_url": "https://ameblo.jp/nmb48/entry-12987306333.html",
+    "pub_date": "Sat, 12 Dec 2026 21:00:00 +0900",
     "date": "2026-12-13",
     "year_month": "2026-12",
     "date_display": "2026年12月13日(日)",
@@ -522,13 +524,13 @@
     "full_title": "「青春！恋のDestination」公演",
     "event_type": "",
     "is_members_undecided": false,
-    "members_raw": "青原優花、石山千尋、内田愛彩、衣笠彩実、木根彩呂花、澁谷愛紗南、新澤菜央、竹田京加、田中美空、西田帆花、福野杏実、松岡さくら、村井悠莉、桜井ひまり、高橋樹奈、西住美咲妃",
+    "members_raw": "青原優花、石山千尋、衣笠彩実、木根彩呂花、坂下真心、澁谷愛紗南、新澤菜央、竹田京加、田中美空、西田帆花、福野杏実、松岡さくら、村井悠莉、桜井ひまり、高橋樹奈、西住美咲妃",
     "members": [
       "aobara_yuka_dec50853",
       "ishiyama_chihiro_764a26dd",
-      "uchida_aisha_c556d182",
       "kinugasa_ayami_0b95ac10",
       "kine_iroha_5de22a82",
+      "sakashita_mako_eace6ab1",
       "shibuya_asana_97969ded",
       "shinzawa_nao_e5dbe82d",
       "takeda_kyoka_15efbecb",
@@ -541,7 +543,9 @@
       "takahashi_juna_b8719149",
       "nishizumi_misaki_eb59e4c9"
     ],
-    "special_notes": [],
+    "special_notes": [
+      "※内田愛彩が体調不良の為休演。坂下真心が出演いたします。"
+    ],
     "fany_performance_id": null,
     "ticket_sales": []
   },
@@ -694,12 +698,12 @@
       "wada_kotone_0de2410c"
     ],
     "special_notes": [
-      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※来場者限定メッセージ入りL版写真付き",
-      "※当キャンペーンは予告なく終了する場合がございます。",
       "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
+      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※平日の通常公演限定となります。",
-      "※応募方法は通常通りです。応募枠も問いません。"
+      "※応募方法は通常通りです。応募枠も問いません。",
+      "※当キャンペーンは予告なく終了する場合がございます。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -747,7 +751,7 @@
     "entry_id": "12986798446",
     "entry_title": "12月21日～12月25日 NMB48劇場公演スケジュール",
     "entry_url": "https://ameblo.jp/nmb48/entry-12986798446.html",
-    "pub_date": "Mon, 07 Dec 2026 14:45:00 +0900",
+    "pub_date": "Sun, 13 Dec 2026 09:15:00 +0900",
     "date": "2026-12-21",
     "year_month": "2026-12",
     "date_display": "2026年12月21日(月)",
@@ -756,16 +760,33 @@
     "title": "青春！恋のDestination",
     "full_title": "「青春！恋のDestination」公演【塩月希依音 生誕祭】",
     "event_type": "塩月希依音 生誕祭",
-    "is_members_undecided": true,
-    "members_raw": "※出演メンバーは決まり次第お知らせいたします。",
-    "members": [],
+    "is_members_undecided": false,
+    "members_raw": "青原優花、石山千尋、衣笠彩実、塩月希依音、新澤菜央、竹田京加、田中美空、中川朋香、西島梨央、西田帆花、松本海日菜、山口美桜、赤松昊、善家侑莉花、田中れい、和田承子",
+    "members": [
+      "aobara_yuka_dec50853",
+      "ishiyama_chihiro_764a26dd",
+      "kinugasa_ayami_0b95ac10",
+      "shiotsuki_keito_6c5554d2",
+      "shinzawa_nao_e5dbe82d",
+      "takeda_kyoka_15efbecb",
+      "tanaka_misora_9ad35a72",
+      "nakagawa_tomoka_e788642d",
+      "nishijima_rio_eeea8286",
+      "nishida_honoka_205dea6d",
+      "matsumoto_mihina_7256d406",
+      "yamaguchi_mio_768539d7",
+      "akamatsu_sora_bef4eef4",
+      "zenke_yurika_e8979f20",
+      "tanaka_rei_c3015de1",
+      "wada_kotone_0de2410c"
+    ],
     "special_notes": [
-      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※来場者限定メッセージ入りL版写真付き",
-      "※当キャンペーンは予告なく終了する場合がございます。",
       "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
+      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※平日の通常公演限定となります。",
-      "※応募方法は通常通りです。応募枠も問いません。"
+      "※応募方法は通常通りです。応募枠も問いません。",
+      "※当キャンペーンは予告なく終了する場合がございます。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -775,7 +796,7 @@
     "entry_id": "12986798446",
     "entry_title": "12月21日～12月25日 NMB48劇場公演スケジュール",
     "entry_url": "https://ameblo.jp/nmb48/entry-12986798446.html",
-    "pub_date": "Mon, 07 Dec 2026 14:45:00 +0900",
+    "pub_date": "Sun, 13 Dec 2026 09:15:00 +0900",
     "date": "2026-12-23",
     "year_month": "2026-12",
     "date_display": "2026年12月23日(水)",
@@ -815,7 +836,7 @@
     "entry_id": "12986798446",
     "entry_title": "12月21日～12月25日 NMB48劇場公演スケジュール",
     "entry_url": "https://ameblo.jp/nmb48/entry-12986798446.html",
-    "pub_date": "Mon, 07 Dec 2026 14:45:00 +0900",
+    "pub_date": "Sun, 13 Dec 2026 09:15:00 +0900",
     "date": "2026-12-23",
     "year_month": "2026-12",
     "date_display": "2026年12月23日(水)",
@@ -855,7 +876,7 @@
     "entry_id": "12986798446",
     "entry_title": "12月21日～12月25日 NMB48劇場公演スケジュール",
     "entry_url": "https://ameblo.jp/nmb48/entry-12986798446.html",
-    "pub_date": "Mon, 07 Dec 2026 14:45:00 +0900",
+    "pub_date": "Sun, 13 Dec 2026 09:15:00 +0900",
     "date": "2026-12-24",
     "year_month": "2026-12",
     "date_display": "2026年12月24日(木)",
@@ -864,9 +885,26 @@
     "title": "情熱！めっちゃ楽舞友",
     "full_title": "「情熱！めっちゃ楽舞友」公演",
     "event_type": "",
-    "is_members_undecided": true,
-    "members_raw": "※出演メンバーは決まり次第お知らせいたします。",
-    "members": [],
+    "is_members_undecided": false,
+    "members_raw": "池田典愛、泉綾乃、板垣心和、内田愛彩、坂下真心、坂田心咲、竹田京加、中川朋香、西島梨央、西田帆花、平山真衣、松岡さくら、松本海日菜、三鴨くるみ、宮本杏海、西住美咲妃",
+    "members": [
+      "ikeda_tenna_b664d319",
+      "izumi_ayano_449f220f",
+      "itagaki_koyori_9c921151",
+      "uchida_aisha_c556d182",
+      "sakashita_mako_eace6ab1",
+      "sakata_misaki_38cb0d10",
+      "takeda_kyoka_15efbecb",
+      "nakagawa_tomoka_e788642d",
+      "nishijima_rio_eeea8286",
+      "nishida_honoka_205dea6d",
+      "hirayama_mai_a5f8e922",
+      "matsuoka_sakura_791781d4",
+      "matsumoto_mihina_7256d406",
+      "mikamo_kurumi_8dba0323",
+      "miyamoto_ami_d1832929",
+      "nishizumi_misaki_eb59e4c9"
+    ],
     "special_notes": [],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -876,7 +914,7 @@
     "entry_id": "12986798446",
     "entry_title": "12月21日～12月25日 NMB48劇場公演スケジュール",
     "entry_url": "https://ameblo.jp/nmb48/entry-12986798446.html",
-    "pub_date": "Mon, 07 Dec 2026 14:45:00 +0900",
+    "pub_date": "Sun, 13 Dec 2026 09:15:00 +0900",
     "date": "2026-12-25",
     "year_month": "2026-12",
     "date_display": "2026年12月25日(金)",
