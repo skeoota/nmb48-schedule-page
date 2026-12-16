@@ -227,12 +227,12 @@
       "nishizumi_misaki_eb59e4c9"
     ],
     "special_notes": [
-      "※当キャンペーンは予告なく終了する場合がございます。",
-      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
-      "※応募方法は通常通りです。応募枠も問いません。",
+      "※平日の通常公演限定となります。",
       "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※来場者限定メッセージ入りL版写真付き",
-      "※平日の通常公演限定となります。"
+      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
+      "※応募方法は通常通りです。応募枠も問いません。",
+      "※当キャンペーンは予告なく終了する場合がございます。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -628,11 +628,11 @@
     "ticket_sales": []
   },
   {
-    "id": "show_2026-12-17_1830_3",
-    "entry_id": "12986096272",
-    "entry_title": "12月14日～12月20日 NMB48劇場公演スケジュール",
-    "entry_url": "https://ameblo.jp/nmb48/entry-12986096272.html",
-    "pub_date": "Mon, 07 Dec 2026 13:30:00 +0900",
+    "id": "show_2026-12-17_1830_1",
+    "entry_id": "12987659641",
+    "entry_title": "12月17日公演 出演メンバー変更のお知らせ",
+    "entry_url": "https://ameblo.jp/nmb48/entry-12987659641.html",
+    "pub_date": "Wed, 16 Dec 2026 21:00:00 +0900",
     "date": "2026-12-17",
     "year_month": "2026-12",
     "date_display": "2026年12月17日(木)",
@@ -642,23 +642,25 @@
     "full_title": "「天使のユートピア」公演【モバイル会員限定】",
     "event_type": "モバイル会員限定",
     "is_members_undecided": false,
-    "members_raw": "青原優花、石山千尋、泉綾乃、板垣心和、坂下真心、坂田心咲、桜田彩叶、塩月希依音、新澤菜央、龍本弥生、平山真衣、松岡さくら、三鴨くるみ",
+    "members_raw": "青原優花、石山千尋、泉綾乃、板垣心和、坂田心咲、桜田彩叶、塩月希依音、新澤菜央、龍本弥生、田中美空、平山真衣、松岡さくら、三鴨くるみ",
     "members": [
       "aobara_yuka_dec50853",
       "ishiyama_chihiro_764a26dd",
       "izumi_ayano_449f220f",
       "itagaki_koyori_9c921151",
-      "sakashita_mako_eace6ab1",
       "sakata_misaki_38cb0d10",
       "sakurada_ayaka_0f654b92",
       "shiotsuki_keito_6c5554d2",
       "shinzawa_nao_e5dbe82d",
       "tatsumoto_yayoi_8c564fd8",
+      "tanaka_misora_9ad35a72",
       "hirayama_mai_a5f8e922",
       "matsuoka_sakura_791781d4",
       "mikamo_kurumi_8dba0323"
     ],
-    "special_notes": [],
+    "special_notes": [
+      "※坂下真心が体調不良の為休演。田中美空が出演いたします。"
+    ],
     "fany_performance_id": null,
     "ticket_sales": []
   },
@@ -697,12 +699,12 @@
       "wada_kotone_0de2410c"
     ],
     "special_notes": [
-      "※当キャンペーンは予告なく終了する場合がございます。",
-      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
-      "※応募方法は通常通りです。応募枠も問いません。",
+      "※平日の通常公演限定となります。",
       "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※来場者限定メッセージ入りL版写真付き",
-      "※平日の通常公演限定となります。"
+      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
+      "※応募方法は通常通りです。応募枠も問いません。",
+      "※当キャンペーンは予告なく終了する場合がございます。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -746,11 +748,11 @@
     "ticket_sales": []
   },
   {
-    "id": "show_2026-12-21_1830_6",
-    "entry_id": "12986798446",
-    "entry_title": "12月21日～12月25日 NMB48劇場公演スケジュール",
-    "entry_url": "https://ameblo.jp/nmb48/entry-12986798446.html",
-    "pub_date": "Mon, 14 Dec 2026 15:40:00 +0900",
+    "id": "show_2026-12-21_1830_1",
+    "entry_id": "12987667480",
+    "entry_title": "12月21日公演 出演メンバー変更のお知らせ",
+    "entry_url": "https://ameblo.jp/nmb48/entry-12987667480.html",
+    "pub_date": "Wed, 16 Dec 2026 20:30:00 +0900",
     "date": "2026-12-21",
     "year_month": "2026-12",
     "date_display": "2026年12月21日(月)",
@@ -760,7 +762,7 @@
     "full_title": "「青春！恋のDestination」公演【塩月希依音 生誕祭】",
     "event_type": "塩月希依音 生誕祭",
     "is_members_undecided": false,
-    "members_raw": "青原優花、石山千尋、衣笠彩実、塩月希依音、新澤菜央、竹田京加、田中美空、中川朋香、西島梨央、西田帆花、松本海日菜、山口美桜、赤松昊、善家侑莉花、田中れい、和田承子",
+    "members_raw": "青原優花、石山千尋、衣笠彩実、塩月希依音、新澤菜央、竹田京加、田中ミリア、中川朋香、西島梨央、西田帆花、松本海日菜、山口美桜、赤松昊、善家侑莉花、田中れい、和田承子",
     "members": [
       "aobara_yuka_dec50853",
       "ishiyama_chihiro_764a26dd",
@@ -768,7 +770,7 @@
       "shiotsuki_keito_6c5554d2",
       "shinzawa_nao_e5dbe82d",
       "takeda_kyoka_15efbecb",
-      "tanaka_misora_9ad35a72",
+      "tanaka_miria_dd56eb4e",
       "nakagawa_tomoka_e788642d",
       "nishijima_rio_eeea8286",
       "nishida_honoka_205dea6d",
@@ -780,12 +782,7 @@
       "wada_kotone_0de2410c"
     ],
     "special_notes": [
-      "※当キャンペーンは予告なく終了する場合がございます。",
-      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
-      "※応募方法は通常通りです。応募枠も問いません。",
-      "※当日中にお引き換えください。後日のお渡しは致しかねます。",
-      "※来場者限定メッセージ入りL版写真付き",
-      "※平日の通常公演限定となります。"
+      "※田中美空が都合により休演。田中ミリアが出演いたします。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
@@ -1036,12 +1033,12 @@
     "members_raw": "※出演メンバーは決まり次第お知らせいたします。",
     "members": [],
     "special_notes": [
-      "※当キャンペーンは予告なく終了する場合がございます。",
-      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
-      "※応募方法は通常通りです。応募枠も問いません。",
+      "※平日の通常公演限定となります。",
       "※当日中にお引き換えください。後日のお渡しは致しかねます。",
       "※特製卒業記念グッズ付",
-      "※平日の通常公演限定となります。"
+      "※本公演では「NMB48 ROOMS会員先行」を実施いたします。",
+      "※応募方法は通常通りです。応募枠も問いません。",
+      "※当キャンペーンは予告なく終了する場合がございます。"
     ],
     "fany_performance_id": null,
     "ticket_sales": []
